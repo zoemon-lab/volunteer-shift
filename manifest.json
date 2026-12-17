@@ -1,0 +1,27 @@
+{
+  "name": "ボランティアシフト｜保護者ボランティアの募集・シフト",
+  "short_name": "ボランティアシフト",
+  "description": "行事：名前・日付・集合場所・持ち物、時間帯（例：8:30〜10:00、10:00〜11:30）。仕事：受付・駐輪場・救護・片付けなど、時間帯ごとの必要人数、ひとこと説明。募集：保護者用リンク（QR）。保護者は名前・学年組・連絡先（任意）・入",
+  "id": "/volunteer-shift/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#16a34a",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
